@@ -1,0 +1,63 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: rgb(20, 20, 20);
+    color: aliceblue;
+    font-family: "Outfit", sans-serif;
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.result-area{
+    width: 900px;
+    height: 700px;
+    background-color: rgb(15, 15, 15);
+    border: 1px solid #2c2c2c;
+    border-radius: 15px;
+    box-shadow: 0px 2px 8px 0px black;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.input-area{
+    width: 920px;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+.input-area input{
+    outline: none;
+    border: 1px solid #2c2c2c;
+    color: aliceblue;
+    border-radius: 5px;
+    padding-left: 10px;
+    background-color: rgba(255, 255, 255, 0);
+    height: 50px;
+    width: 750px;
+    font-size: 24px;
+    box-shadow: 0px 2px 8px 0px black;
+    font-family: "Outfit", sans-serif;
+}
+
+.input-area button{
+    width: 125px;
+    height: 50px;
+    border-radius: 25px;
+    font-size: 24px;
+    margin-left: 10px;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+    box-shadow: 0px 2px 8px 0px black;
+    font-family: "Outfit", sans-serif;
+}
